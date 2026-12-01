@@ -5,11 +5,11 @@
   },
   "login": "nickadian",
   "since": "2021-08-26",
-  "total": 32496,
+  "total": 33004,
   "current": {
-    "length": 85,
+    "length": 86,
     "start": "2026-09-07",
-    "end": "2026-11-30"
+    "end": "2026-12-01"
   },
   "longest": {
     "length": 92,
@@ -17,18 +17,18 @@
     "end": "2026-05-15"
   },
   "loc": {
-    "added": 10423477,
-    "removed": 2346437,
-    "commits": 14346,
+    "added": 10493143,
+    "removed": 2349224,
+    "commits": 14477,
     "repos": 24,
     "languages": {
-      "Markdown": 362239,
-      "Other": 105694,
-      "Shell": 18811,
-      "TypeScript": 8712372,
-      "SQL": 166921,
-      "JavaScript": 633654,
-      "HTML": 93874,
+      "Markdown": 362673,
+      "Other": 105740,
+      "Shell": 19264,
+      "TypeScript": 8779147,
+      "SQL": 167553,
+      "JavaScript": 634776,
+      "HTML": 94078,
       "CSS": 254399,
       "YAML": 37631,
       "Swift": 22790,
