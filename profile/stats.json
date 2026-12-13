@@ -1,40 +1,40 @@
 {
   "year": {
-    "worked": 356,
+    "worked": 357,
     "days": 365
   },
   "login": "nickadian",
   "since": "2021-08-26",
-  "total": 36131,
+  "total": 37992,
   "current": {
-    "length": 94,
+    "length": 98,
     "start": "2026-09-07",
-    "end": "2026-12-09"
+    "end": "2026-12-13"
   },
   "longest": {
-    "length": 94,
+    "length": 98,
     "start": "2026-09-07",
-    "end": "2026-12-09"
+    "end": "2026-12-13"
   },
   "loc": {
-    "added": 11029241,
-    "removed": 2380529,
-    "commits": 15617,
+    "added": 11344829,
+    "removed": 2400231,
+    "commits": 16389,
     "repos": 24,
     "languages": {
-      "Markdown": 384658,
-      "Other": 105975,
-      "Shell": 20735,
-      "TypeScript": 9248062,
-      "SQL": 176773,
-      "JavaScript": 651015,
-      "HTML": 98664,
-      "CSS": 267758,
+      "Markdown": 410904,
+      "Other": 106094,
+      "Shell": 22062,
+      "TypeScript": 9504930,
+      "SQL": 191431,
+      "JavaScript": 663884,
+      "HTML": 99268,
+      "CSS": 270648,
       "YAML": 37710,
       "Swift": 22791,
       "Java": 98,
       "Kotlin": 5763,
-      "Python": 8948,
+      "Python": 8955,
       "Ruby": 291
     }
   }
